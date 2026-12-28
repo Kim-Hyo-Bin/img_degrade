@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Test artifacts
+playwright-report/
+test-results/
+blob-report/
+coverage/
+
+# Browser downloads and generated output
+*.log
+*.png.tmp
+*.jpg.tmp
+*.jpeg.tmp
+*.webp.tmp
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local environment
+.env
+.env.*
+!.env.example
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Deployment and local state
+.azure/
+.azure/*.env

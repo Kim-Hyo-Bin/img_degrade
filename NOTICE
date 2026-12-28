@@ -1,0 +1,29 @@
+Image Degrader
+
+Copyright 2026 HyoBin Kim
+
+Origin project: Image Degrader
+Repository/workspace origin: img_degrade
+
+This project includes and extends the original standalone vanilla JavaScript implementation
+of Image Degrader. The original implementation and subsequent modifications are licensed
+under the Apache License, Version 2.0.
+
+Third-party development dependencies:
+
+- @playwright/test 1.66.1
+  Copyright: Microsoft Corporation
+  Licensed under the Apache License, Version 2.0
+
+- playwright 1.66.1
+  Copyright: Microsoft Corporation
+  Licensed under the Apache License, Version 2.0
+
+- playwright-core 1.66.1
+  Copyright: Microsoft Corporation
+  Licensed under the Apache License, Version 2.0
+
+These dependencies are used only for local development and automated browser testing.
+They are not runtime dependencies of Image Degrader.
+
+A copy of the Apache License is provided in the LICENSE file.
