@@ -65,7 +65,7 @@
       if (!cssText) {
         try {
           const cssUrl = new URL('styles.css', scriptUrl.href);
-          cssText = await fetch(cssUrl).then((response) => response.ok ? response.text() : '');
+          cssText = await fetch(cssUrl, { cache: 'no-cache' }).then((response) => response.ok ? response.text() : '');
         } catch (err) {
           console.warn('ImageDegrader: failed to load stylesheet', err);
         }
