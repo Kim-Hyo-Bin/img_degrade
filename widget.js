@@ -76,6 +76,7 @@
         .replace(':root {', ':host {')
         .replace(':root[data-theme="dark"] {', ':host(.dark) {')
         .replace('body {', ':host {')
+        .replace('min-height: 100vh;', 'min-height: 0;')
         .replace(/(^|\n)\.app \{/g, '$1.app {');
       shadow.append(style);
 
