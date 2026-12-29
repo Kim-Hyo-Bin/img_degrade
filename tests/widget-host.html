@@ -14,13 +14,13 @@
   <h1>Widget Host</h1>
   <div id="widget-en" class="widget" lang="en"></div>
   <div id="widget-ko" class="widget" lang="ko"></div>
-  <script src="/i18n.js?v=4"></script>
-  <script src="/imageProcessor.js?v=4"></script>
-  <script src="/appController.js?v=4"></script>
-  <script src="/widget.js?v=4"></script>
+  <script src="../i18n.js?v=4"></script>
+  <script src="../imageProcessor.js?v=4"></script>
+  <script src="../appController.js?v=4"></script>
+  <script src="../widget.js?v=4"></script>
   <script>
     (async () => {
-      const cssText = await fetch('/styles.css').then((response) => response.text());
+      const cssText = await fetch('../styles.css').then((response) => response.text());
       window.widgetInstances = await Promise.all([
         ImageDegrader.mount(document.querySelector('#widget-en'), { lang: 'en', cssText }),
         ImageDegrader.mount(document.querySelector('#widget-ko'), { lang: 'ko', cssText })
