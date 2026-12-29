@@ -1,4 +1,5 @@
 (() => {
+  const SCRIPT_SRC = document.currentScript?.src || '';
   const instances = new WeakMap();
   const mounting = new WeakSet();
 
@@ -59,7 +60,7 @@
     mounting.add(container);
     try {
       const shadow = container.attachShadow({ mode: 'open' });
-      const scriptUrl = new URL(document.currentScript?.src || window.location.href);
+      const scriptUrl = new URL(SCRIPT_SRC || window.location.href);
       let cssText = options.cssText || '';
       if (!cssText) {
         try {
